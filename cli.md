@@ -29,3 +29,4 @@ CLI feature 28 added
 CLI feature 29 added
 CLI feature 30 added
 CLI feature 1 added
+CLI feature 2 added
