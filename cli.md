@@ -94,3 +94,4 @@ CLI feature 63 added
 CLI feature 64 added
 CLI feature 65 added
 CLI feature 66 added
+CLI feature 67 added
